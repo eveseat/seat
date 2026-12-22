@@ -99,7 +99,9 @@
                     "PKSA-zwc5-qtrz-zm1n": { "on-audit": false, "reason": "SeAT 5 requires Laravel 10, which replaces illuminate/mail." },
                     "PKSA-zz6c-99qn-3hnd": { "on-audit": false, "reason": "SeAT 5 requires laravel/framework 10." },
                     "PKSA-4m8w-st5d-6d84": { "on-audit": false, "reason": "Laravel 10 requires nesbot/carbon 2." },
-                    "PKSA-f7y1-63y2-26n7": { "on-audit": false, "reason": "Laravel 10 requires nesbot/carbon 2." }
+                    "PKSA-f7y1-63y2-26n7": { "on-audit": false, "reason": "Laravel 10 requires nesbot/carbon 2." },
+                    "PKSA-jdx3-g8fs-b4gf": { "on-audit": false, "reason": "ESEye requires ext-gmp, which avoids the affected JWT fallback." },
+                    "PKSA-y3xw-khw2-xjb1": { "on-audit": false, "reason": "ESEye verifies signed JWS tokens and does not process general JSON JWE." }
                 }
             }
         }
