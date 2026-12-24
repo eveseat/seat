@@ -13,7 +13,7 @@
     "require": {
         "php": "^8.2",
         "guzzlehttp/guzzle": "^7.2",
-        "laravel/framework": "^10.0",
+        "laravel/framework": "^10.50.4",
         "laravel/tinker": "^2.7",
         "eveseat/api": "^5.0",
         "eveseat/eveapi": "^5.0",
@@ -58,7 +58,39 @@
         "optimize-autoloader": true,
         "preferred-install": "dist",
         "sort-packages": true,
-        "discard-changes": true
+        "discard-changes": true,
+        "policy": {
+            "advisories": {
+                "ignore": {
+                    "laravel/framework": {
+                        "on-audit": false,
+                        "reason": "SeAT 5 requires Laravel 10, which has advisories with no Laravel 10 fix."
+                    },
+                    "laravel/serializable-closure": {
+                        "on-audit": false,
+                        "reason": "Laravel 10 requires laravel/serializable-closure 1."
+                    },
+                    "nesbot/carbon": {
+                        "on-audit": false,
+                        "reason": "Laravel 10 requires nesbot/carbon 2."
+                    }
+                },
+                "ignore-id": {
+                    "PKSA-zwc5-qtrz-zm1n": {
+                        "on-audit": false,
+                        "reason": "Affects illuminate/mail, which laravel/framework replaces. Not shown by composer audit."
+                    },
+                    "PKSA-jdx3-g8fs-b4gf": {
+                        "on-audit": false,
+                        "reason": "ESEye requires ext-gmp, which avoids the affected JWT fallback."
+                    },
+                    "PKSA-y3xw-khw2-xjb1": {
+                        "on-audit": false,
+                        "reason": "ESEye verifies signed JWS tokens and does not process general JSON JWE."
+                    }
+                }
+            }
+        }
     },
     "minimum-stability": "dev",
     "prefer-stable": true
